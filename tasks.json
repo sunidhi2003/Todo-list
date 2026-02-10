@@ -1,0 +1,12 @@
+[
+  {
+    "id": 1770735094381,
+    "title": "Second task",
+    "status": "in-progress"
+  },
+  {
+    "id": 1770735828004,
+    "title": "Task from CLI",
+    "status": "pending"
+  }
+]
